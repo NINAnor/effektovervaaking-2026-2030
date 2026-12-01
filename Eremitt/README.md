@@ -89,9 +89,9 @@ for å vurdere potensielle utsettingslokaliteter, og fylte det ut for
 Danmark naturreservat i Frogn kommune og Søndre Berg i Tønsberg kommune.
 Danmark naturreservat har mange hule eiker og vurderes som godt egnet
 nå, og som svært godt egnet etter krattrydding og fristilling, forutsatt
-at klimaet er gunstig nok for eremitt. Søndre Berg er trolig norges
+at klimaet er gunstig nok for eremitt. Søndre Berg er trolig Norges
 beste eikehage med en rekke forskriftseiker. Nye utsettingslokaliteter
-må vurderes mot lokaliteter som vurderes som best egnet Det ble ikke
+må vurderes mot lokaliteter som vurderes som best egnet. Det ble ikke
 gjennomført skjøtselstiltak eller dataanalyser i 2026. Vi anbefaler å
 fortsette innsamlingen av individer, helst gjennom internasjonalt
 samarbeid, med sikte på en populasjonsgenetisk analyse av så stor del av
