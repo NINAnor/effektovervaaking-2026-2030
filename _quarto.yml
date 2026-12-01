@@ -2,6 +2,7 @@ project:
   type: book
   output-dir: _site
   execute-dir: file
+  pre-render: scripts/book-refs.py # viser referansene i hvert kapittel (se skriptet)
 
 book:
   title: "Effektovervåking 2026–2030"
