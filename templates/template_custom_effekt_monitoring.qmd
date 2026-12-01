@@ -310,7 +310,9 @@ Anbefalinger for videreføring av delprosjektet – endringer i metodikk? Utvide
 
 ## 8. References
 
-::: {#refs}
+<!-- {#refs} med fire kolon: ellers skjuler Quarto-boka referansene i kapittelet -->
+
+:::: {#refs}
 :::
 
 

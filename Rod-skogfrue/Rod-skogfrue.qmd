@@ -466,7 +466,9 @@ Observasjoner i felt indikerer at rød skogfrue kan vokse under ulike økologisk
 
 ## 8. Referanser
 
-::: {#refs}
+<!-- {#refs} med fire kolon: ellers skjuler Quarto-boka referansene i kapittelet -->
+
+:::: {#refs}
 :::
 
 ## 9. Author contributions

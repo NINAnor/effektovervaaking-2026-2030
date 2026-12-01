@@ -312,7 +312,9 @@ Bevaringsutsetting bør testes på lokaliteten fra 2027. Materialet fra vekstfor
 
 ## 8. Referanser
 
-::: {#refs}
+<!-- {#refs} med fire kolon: ellers skjuler Quarto-boka referansene i kapittelet -->
+
+:::: {#refs}
 :::
 
 ## 9. Author contributions

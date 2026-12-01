@@ -730,7 +730,9 @@ Videreføring av overvåkingen kan gi generell kunnskap om tiden det tar før ti
 
 ## 8. Referanser
 
-::: {#refs}
+<!-- {#refs} med fire kolon: ellers skjuler Quarto-boka referansene i kapittelet -->
+
+:::: {#refs}
 :::
 
 ## 9. Author contributions

@@ -1209,7 +1209,9 @@ Larvehullene er sårbare for tråkk fra mennesker og hunder. Skilt som informere
 
 ## 8. Referanser
 
-::: {#refs}
+<!-- {#refs} med fire kolon: ellers skjuler Quarto-boka referansene i kapittelet -->
+
+:::: {#refs}
 :::
 
 ## 9. Author contributions

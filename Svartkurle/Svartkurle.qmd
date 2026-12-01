@@ -395,7 +395,9 @@ Undersøkelsene fra Sølendet og Svanvollen representerer langtidsdata fra to vi
 
 ## 8. Referanser
 
-::: {#refs}
+<!-- {#refs} med fire kolon: ellers skjuler Quarto-boka referansene i kapittelet -->
+
+:::: {#refs}
 :::
 
 ## 9. Author contributions

@@ -379,7 +379,9 @@ Vi anbefaler videre at flere potensielle bevaringsutsettingslokaliteter vurderes
 
 ## 8. Referanser
 
-::: {#refs}
+<!-- {#refs} med fire kolon: ellers skjuler Quarto-boka referansene i kapittelet -->
+
+:::: {#refs}
 :::
 
 ## 9. Author contributions

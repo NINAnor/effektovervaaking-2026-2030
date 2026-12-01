@@ -445,7 +445,9 @@ I 2026 er det også gjennomført skjøtsel på potensielle utsettingslokaliteter
 
 ## 8. Referanser
 
-::: {#refs}
+<!-- {#refs} med fire kolon: ellers skjuler Quarto-boka referansene i kapittelet -->
+
+:::: {#refs}
 :::
 
 ## 9. Author contributions

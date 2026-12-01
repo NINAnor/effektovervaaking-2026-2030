@@ -1071,7 +1071,9 @@ Skilt ved de mest besøkte stedene, som fiskeplassene og gapahuken på Kregneste
 
 ## 8. Referanser
 
-::: {#refs}
+<!-- {#refs} med fire kolon: ellers skjuler Quarto-boka referansene i kapittelet -->
+
+:::: {#refs}
 :::
 
 ## 9. Author contributions
