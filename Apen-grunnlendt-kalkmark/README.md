@@ -1594,10 +1594,10 @@ Fremmedartslista 2023*. Artsdatabanken.
 
 **CRediT statement**
 
-- Data collection: Marianne Evju, Ruben E. Roos, Eric E. Ombler
+- Data collection: Marianne Evju, Ruben E. Roos, Eric E. Ombler, Jørn O. Løkken
 - Data curation: Marianne Evju, Ida Marielle Mienna
 - Formal analysis: Marianne Evju, Ida Marielle Mienna
-- Writing: Marianne Evju, Ruben E. Roos
+- Writing: Marianne Evju, Ruben E. Roos, Jørn O. Løkken
 - Software: Niccolò Cantu
 
 ## 10. Acknowledgements
