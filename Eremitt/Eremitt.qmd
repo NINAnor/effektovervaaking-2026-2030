@@ -19,7 +19,7 @@ yearAdded: 2026
 yearLastUpdate: 2026
 status: incomplete # complete, incomplete eller deprecated
 Version: "0.1.0" # https://github.com/NINAnor/ecRxiv/wiki#versioning
-VersionComment: Første versjon (utkast)
+VersionComment: Første versjon
 url: https://github.com/NINAnor/ecRxiv/tree/main/indicators/XX_YYYY_ZZZ
 Precision:
 writtenLanguage: Norwegian
@@ -45,14 +45,14 @@ execute:
   warning: false
   message: false
 author:
-  - name: Ruben E. Roos
+  - name: Anders Endrestøl
     affiliations:
       - id: nina
         name: Norsk institutt for naturforskning (NINA)
-  - name: Anders Endrestøl
+  - name: Ruben E. Roos
     affiliations:
       - ref: nina
-AuthorList: Roos, R. E. & Endrestøl, A.
+AuthorList: Endrestøl, A. & Roos, R. E.
 date: today
 data_availability: none
 code_reproducibility: none
@@ -67,7 +67,7 @@ hide: TRUE
 bibliography: references.bib
 ---
 
-<!--# Rapporten leser kun filer i img/. Tekstgrunnlaget er «Eremitt_2026_github.docx» (P:/…/Rapporter_2026_github), et utkast. Kommentarene fra Word-dokumentet er tatt med som kommentarer i teksten. -->
+<!--# Rapporten leser kun filer i img/. Tekstgrunnlaget er «Eremitt_2026_github_final.docx» (P:/…/Rapporter_2026_github/Final). Kommentarene fra Word-dokumentet er tatt med som kommentarer i teksten. -->
 
 ```{r setup}
 #| include: false
@@ -205,27 +205,20 @@ meta |>
 
 <hr />
 
-::: callout-warning
-## Utkast
-
-Dette er et utkast. Teksten er ikke ferdig og kan bli endret.
-:::
-
 ## Oppsummering
 
-Eremitt *Osmoderma eremita* er en stor bille som lever i gamle, hule løvtrær. Arten er vurdert som kritisk truet (CR) i Norge, og den eneste kjente naturlige forekomsten er på Tønsberg gamle kirkegård. Siden 2017 er det også satt ut individer ved Søndre Berg, der det de fleste år er sett voksne eremitt som stammer fra tidligere utsatte larver. Før bevaringsutsetting utvides til flere lokaliteter, trengs det kunnskap om den genetiske variasjonen i bestanden og om hvilke lokaliteter som egner seg for utsetting. I 2026 samlet vi inn 11 larver fra sju lokaliteter i Västra Götalands län og Östergötlands län i Sverige, og vi har i tillegg fått ett individ fra Italia og tre larver fra Danmark. Materialet skal brukes i populasjonsgenetiske analyser. Vi utviklet også et feltskjema for å vurdere potensielle utsettingslokaliteter, og fylte det ut for Danmark naturreservat i Frogn kommune. Lokaliteten har mange hule eiker og vurderes som godt egnet nå, og som svært godt egnet etter krattrydding og fristilling, forutsatt at klimaet er gunstig nok for eremitt. Det ble ikke gjennomført skjøtselstiltak eller dataanalyser i 2026. Vi anbefaler å fortsette innsamlingen av individer, helst gjennom internasjonalt samarbeid, med sikte på en populasjonsgenetisk analyse av så stor del av utbredelsesområdet som mulig.
+Eremitt *Osmoderma eremita* er en stor bille som lever i gamle, hule løvtrær. Arten er vurdert som kritisk truet (CR) i Norge, og den eneste kjente naturlige forekomsten er på Tønsberg gamle kirkegård. Siden 2017 er det også satt ut individer ved Søndre Berg, der det siden 2020 er sett voksne eremitt som stammer fra tidligere utsatte larver. Før bevaringsutsetting utvides til flere lokaliteter, trengs det kunnskap om den genetiske variasjonen i bestanden og om hvilke lokaliteter som egner seg for utsetting. I 2026 samlet vi inn 11 larver fra sju lokaliteter i Västra Götalands län og Östergötlands län i Sverige, og vi har i tillegg fått ett individ fra Italia og tre larver fra Danmark. Materialet skal brukes i populasjonsgenetiske analyser. Vi utviklet også et feltskjema for å vurdere potensielle utsettingslokaliteter, og fylte det ut for Danmark naturreservat i Frogn kommune og Søndre Berg i Tønsberg kommune. Danmark naturreservat har mange hule eiker og vurderes som godt egnet nå, og som svært godt egnet etter krattrydding og fristilling, forutsatt at klimaet er gunstig nok for eremitt. Søndre Berg er trolig norges beste eikehage med en rekke forskriftseiker. Nye utsettingslokaliteter må vurderes mot lokaliteter som vurderes som best egnet Det ble ikke gjennomført skjøtselstiltak eller dataanalyser i 2026. Vi anbefaler å fortsette innsamlingen av individer, helst gjennom internasjonalt samarbeid, med sikte på en populasjonsgenetisk analyse av så stor del av utbredelsesområdet som mulig.
+
+<!--# Kommentar (Ruben E. Roos) til «Nye utsettingslokaliteter må vurderes …»: @Anders Endrestøl Eller: nye utsettingslokaliteter må vurderes mot lokaliteter som vurderes som best egnet, men forekomst er ikke nødvendigvis en indikator for optimal kvalitet? Eller noe sånt noe? -->
+<!--# Kommentar (Ruben E. Roos): Altså, at selv om arten (eremitt eller en av de andre i prosjektet) forekommer på en lokalitet, at dette ikke betyr at lokaliteten er i optimalt tilstand (arten er jo truet for en grunn) -->
 
 ## English summary
 
-The hermit beetle (*Osmoderma eremita*) is a large beetle that lives in old, hollow deciduous trees. It is assessed as Critically Endangered (CR) in Norway, and its only known natural population is at Tønsberg old cemetery. Since 2017, individuals have also been released at Søndre Berg, where adults originating from previously released larvae have been seen in most years. Before conservation translocations are extended to more sites, knowledge is needed about the genetic variation in the population and about which sites are suitable for releases. In 2026, we collected 11 larvae from seven sites in Västra Götaland and Östergötland counties in Sweden, and we also received one individual from Italy and three larvae from Denmark. This material will be used for population genetic analyses. We also developed a field form for assessing potential release sites and completed it for Danmark nature reserve in Frogn municipality. The site has many hollow oaks and is assessed as suitable now, and as highly suitable after shrub clearing and the release of overgrown trees, provided that the climate is favourable enough for the hermit beetle. No management actions or data analyses were carried out in 2026. We recommend continuing to collect individuals, preferably through international collaboration, with the aim of a population genetic analysis covering as much of the species' range as possible.
+The hermit beetle (*Osmoderma eremita*) is a large beetle that lives in old, hollow deciduous trees. It is assessed as Critically Endangered (CR) in Norway, and its only known natural population is at Tønsberg old cemetery. Since 2017, individuals have also been released at Søndre Berg, where adults originating from previously released larvae have been observed since 2020. Before conservation translocations are extended to more sites, knowledge is needed about the genetic variation in the population and about which sites are suitable for releases. In 2026, we collected 11 larvae from seven sites in Västra Götaland and Östergötland counties in Sweden, and we also received one individual from Italy and three larvae from Denmark. This material will be used for population genetic analyses. We also developed a field form for assessing potential release sites and completed it for Danmark nature reserve in Frogn municipality and Søndre Berg in Tønsberg municipality. Danmark nature reserve has many hollow oaks and is assessed as suitable now, and as highly suitable after shrub clearing and the release of overgrown trees, provided that the climate is favourable enough for the hermit beetle. Søndre Berg is probably Norway's best open oak pasture, featuring a number of protected hollow oaks. New release sites must be evaluated against the sites considered most suitable. No management actions or data analyses were carried out in 2026. We recommend continuing to collect individuals, preferably through international collaboration, with the aim of a population genetic analysis covering as much of the species' range as possible.
 
 ## 1. Innledning
 
-<!--# Kommentar (Ruben E. Roos): @Anders Endrestøl Har skrevet litt om på dette, så gjerne les gjennom. Jeg trenger referanser I kapittel 8. -->
-
-Eremitt *Osmoderma eremita* (Scopoli, 1763) er en stor, brunsvart bille i skarabidefamilien (Scarabaeidae) og tilhører underfamilien gullbasser (Cetoniinae). Arten lever i gamle, hule løvtrær og er vurdert som truet i store deler av Europa [@ranius_2005, Nieto et al. 2010; @calix_2018].
-
-<!--# Nieto et al. 2010 mangler i referanselisten. -->
+Eremitt *Osmoderma eremita* (Scopoli, 1763) er en stor, brunsvart bille i skarabidefamilien (Scarabaeidae) og tilhører underfamilien gullbasser (Cetoniinae). Arten lever i gamle, hule løvtrær og er vurdert som truet i store deler av Europa [@ranius_2005; @nieto_2010; @calix_2018].
 
 I Norge ble eremitt regnet som utdødd fram til den ble gjenfunnet på Tønsberg gamle kirkegård i 2008 [@flaten_2008]. Kirkegården er fortsatt artens eneste kjente naturlige forekomst i Norge. Siden 2017 er det også satt ut individer ved Søndre Berg [@endrestol_2026]. Eremitt ble utpekt som prioritert art ved forskrift 20. mai 2011 med hjemmel i naturmangfoldloven og er vurdert som kritisk truet (CR) i Norsk rødliste for arter 2021 [@odegaard_2021]. Det er tidligere også gjort habitatforsterkende tiltak på lokalitetene [@endrestol_2021].
 
@@ -237,20 +230,17 @@ include_graphics("img/voksen_eremitt_kragenas.jpg")
 
 NINA har gjennomført overvåking av bestanden på Tønsberg kirkegård siden 2009 og bevaringsutsettingen ved Søndre Berg siden 2017. I perioden 2017–2025 er det satt ut til sammen 66 individer (25 voksne og 41 larver) i samme tre, litt ulikt antall hvert år med normalt to voksne (en hann og en hunn) og fire larver [@endrestol_2026]. På den måten har man fått fordelt ulike årsklasser på utsettingene hvert år slik at alle årsklassene blir representert på en forhåpentligvis lik stor andel. Man valgte å sette alle individene i samme tre fordi det ble ansett som viktig å få etablert en solid bestand i ett tre istedenfor å spre det utover. I 2020 begynte man å videoovervåke treet, og så da at voksne eremitt var til stede i treet før man hadde satt ut individer det året, altså stammet de fra tidligere utsatte larver [@endrestol_2021]. Siden har lokaliteten blitt overvåket årlig med video, og alle år (foruten 2025) har man sett voksne individer som stammer fra tidligere larver. I starten var hulheten tettet med netting, men de siste årene har det vært mer eller mindre åpent, og det er mulig at arten har begynt å spre seg på lokaliteten.
 
-<!--# Kommentar (Ruben E. Roos) til «I perioden 2017–2025»: @Anders Endrestøl fyll på årstall og referanse, og litt om hva vi har lært på Søndre Berg -->
-<!--# Kommentar (Ruben E. Roos) til «det er mulig at arten har begynt å spre seg»: Men ikke dokumentert? -->
-
 Før bevaringsutsetting utvides til flere lokaliteter, er det viktig å undersøke den genetiske variasjonen i kildebestanden og vurdere hva den betyr for valg av individer til utsetting. Samtidig bør aktuelle lokaliteter kartlegges og vurderes etter felles kriterier, blant annet hvor mange egnede hule løvtrær som finnes i dag, og om nye trær kan overta som leveområder etter hvert. En slik vurdering vil gi grunnlag for å avgjøre hvilke lokaliteter som er egnet, hvilke skjøtselstiltak som bør gjennomføres før billene settes ut, og hvordan leveområdene kan ivaretas over tid. Dette er i tråd med Miljødirektoratets [-@miljodirektoratet_2023] anbefalinger om å vurdere genetisk risiko, dokumentere lokalitetenes egnethet og gjennomføre nødvendig skjøtsel før utsetting. Denne rapporten bidrar til kunnskapsgrunnlaget for å vurdere videre bevaringsutsetting av eremitt.
 
 ## 2. Formål med delprosjektet
 
 ### 2.1 Målsetning med tiltakene
 
-Hovedformålet med tiltakene er å sikre eremitt langsiktig overlevelse i Norge. Siden arten bare har én naturlig forekomstlokalitet og en begrenset populasjonsstørrelse, har det lenge vært utalt et behov om å gjøre populasjonsgenetiske analyser av eremitt i Norge. Hensikten er å kunne vurdere artens genetiske «helse», altså graden av innavl, mulig bevaringsverdig genetikk, og den genetiske avstanden til andre populasjoner i Europa. Basert på dette igjen kan man vurdere om eremitt i Norge bør eller ikke bør suppleres med individer fra for eksempel Sverige.
+Hovedformålet med tiltakene er å sikre eremitt langsiktig overlevelse i Norge. Siden arten bare har én naturlig forekomstlokalitet og en begrenset populasjonsstørrelse, har det lenge vært uttalt et behov for å gjøre populasjonsgenetiske analyser av eremitt i Norge [@kyrkjeeide_2023]. Hensikten er å kunne vurdere artens genetiske «helse», altså graden av innavl, mulig bevaringsverdig genetikk, og den genetiske avstanden til andre populasjoner i Europa. Basert på dette igjen kan man vurdere om eremitt i Norge bør eller ikke bør suppleres med individer fra for eksempel Sverige.
 
 ### 2.2 Formål med overvåking
 
-Basisovervåkingen har som formål å overvåke bestandsutviklingen av eremitt. Dette finansieres gjennom et eget prosjekt fra Statsforvalteren i Vestfold og Telemark. Effektovervåking vil ha som formål å kunne overvåke effektiviteten av eventuelle tiltak som gjennomføres på fremtidige utsettingslokalitetene, samt vurdere om bevaringsutsetting er vellykket.
+Basisovervåkingen har som formål å overvåke bestandsutviklingen av eremitt. Dette finansieres gjennom et eget prosjekt fra Statsforvalteren i Vestfold og Telemark. Effektovervåking vil ha som formål å overvåke effektiviteten av eventuelle tiltak som gjennomføres på fremtidige utsettingslokaliteter, samt vurdere om bevaringsutsetting er vellykket.
 
 ### 2.3 Forventninger
 
@@ -262,17 +252,15 @@ Gitt at det bare er en naturlig forekomst av eremitt, og at dette er i relativ g
 
 Forekomstlokaliteten ved Tønsberg kirkegård er beskrevet i detalj av @sverdrupthygeson_2011 og senere overvåkingsrapporter [se referanser i @endrestol_2026], og bevaringsutsettingslokaliteten ved Søndre Berg av @endrestol_2022.
 
-<!--# Kommentar (Ruben E. Roos): @Anders Endrestøl Du har vel sikkert beskrevet dette noen steder, Anders? -->
-
 ### 3.2 Tiltak
 
 Det beskrives ingen konkrete skjøtselstiltak i denne rapporten.
 
 ## 4. Datainnsamling
 
-Allerede i 2024 ble det påbegynt en prosess for å samle inn individer av eremitt i Norge med tanke på fremtidige genetiske analyser. Samme år startet en prosess for å få tak i individer fra andre deler av artens utbredelseområde, blant annet Sverige og Italia. Det viste seg vanskelig å få samarbeidspartnere til å samle inn individer i Sverige, og siden søknadsprossene var såpass lang, ble det først i 2026 gitt tillatelse til NINA for å samle inn individer i Sverige. Det ble gitt dispensasjon til å samle inn maksimalt tre individer (larver) fra tre ulike trær per lokalitet på en rekke lokaliteter i Västra Götalands län og Östergötlands län. Vi ønsket å samle inn minst tre larver per lokalitet for å få et bedre grunnlag for å anslå den genetiske variasjonen innen hver lokalitet.
+Allerede i 2024 ble det påbegynt en prosess for å samle inn individer av eremitt i Norge med tanke på fremtidige genetiske analyser. Samme år startet en prosess for å få tak i individer fra andre deler av artens utbredelseområde, blant annet Sverige og Italia. Det viste seg vanskelig å få samarbeidspartnere til å samle inn individer i Sverige, og siden søknadsprosessen var såpass lang, ble det først i 2026 gitt tillatelse til NINA for å samle inn individer i Sverige. Det ble gitt dispensasjon til å samle inn maksimalt tre individer (larver) fra tre ulike trær per lokalitet på en rekke lokaliteter i Västra Götalands län og Östergötlands län. Vi ønsket å samle inn minst tre larver per lokalitet for å få et bedre grunnlag for å anslå den genetiske variasjonen innen hver lokalitet.
 
-Vi har i 2026 dessuten fått et eremitt-individ fra Italia, og tre larver fra en populasjon i Danmark. Samtidig er vi i dialog med andre eksperter fra andre land for å komplettere dette datasettet med flere eremittindivider.
+Vi har i 2026 dessuten fått ett eremitt-individ fra Italia, og tre larver fra en populasjon i Danmark. Samtidig er vi i dialog med andre eksperter fra andre land for å komplettere dette datasettet med flere eremittindivider.
 
 ```{r fig-tunhems-eremitt}
 #| fig-cap: 'Søk etter eremitt i Tunhems ekhagar i Vänersborg kommune i Västra Götaland i Sverige, 29. juli 2026. Foto: Anders Endrestøl/NINA.'
@@ -281,15 +269,15 @@ Vi har i 2026 dessuten fått et eremitt-individ fra Italia, og tre larver fra en
 include_graphics("img/tunhems_ekhage.jpg")
 ```
 
-For å vurdere om en lokalitet kan egne seg for bevaringsutsetting av eremitt, utviklet vi et feltskjema som kombinerer kartdata og feltregistreringer. Skjemaet beskriver lokalitetens areal, naturtyper, årsmiddeltemperatur og eksposisjon, samt antall hule trær og rekrutteringstrær fordelt på treslag. Det omfatter også en vurdering av konnektivitet, skjøtselsbehov og negative påvirkningsfaktorer. Vernestatus, grunneierforhold og adkomst registreres for å vurdere de praktiske forutsetningene for utsetting og oppfølging. I denne rapporten har vi fyllt ut skjemaet for to lokaliteter, forekomstlokaliteten ved Tønsberg kirkegård, og Danmark naturreservat i Frogn kommune. Datagrunnlaget er hentet fra tidligere befaringer gjennomført i tilknytning til andre prosjekter (Hule eiker i Follo regionen, Roos et al. in prep.).
+For å vurdere om en lokalitet kan egne seg for bevaringsutsetting av eremitt, utviklet vi et feltskjema som kombinerer kartdata og feltregistreringer ([Vedlegg 1](#vedlegg-1)). Skjemaet beskriver lokalitetens areal, naturtyper, årsmiddeltemperatur og eksposisjon, samt antall hule trær og rekrutteringstrær fordelt på treslag. Det omfatter også en vurdering av konnektivitet, skjøtselsbehov og negative påvirkningsfaktorer. Vernestatus, grunneierforhold og adkomst registreres for å vurdere de praktiske forutsetningene for utsetting og oppfølging. I denne rapporten har vi fylt ut skjemaet for to lokaliteter, utsettingslokaliteten ved Søndre Berg i Tønsberg kommune, og Danmark naturreservat i Frogn kommune. Datagrunnlaget er hentet fra tidligere befaringer gjennomført i tilknytning til andre prosjekter [@endrestol_2026; @roos_2026].
 
 ## 5. Dataanalyser
 
-Det ble ikke samlet inn feltdata i rapporteringsperioden, og det er derfor ikke gjennomført dataanalyser.
+Det ble ikke gjennomført dataanalyser.
 
 ## 6. Resultater
 
-Det ble samlet inn totalt 11 larver av eremitt fra Sverige fra sju lokaliteter (@tbl-innsamlet-eremitt). Med andre ord, var det flere lokaliteter hvor vi fant færre enn tre eremittlarver. Lokalitetene var i varierende grad mulig å undersøke, og hulhetene var i ikke i alle tilfeller tilgjengelige for å undersøkes.
+Det ble samlet inn totalt 11 larver av eremitt fra Sverige fra sju lokaliteter (@tbl-innsamlet-eremitt). Med andre ord var det flere lokaliteter hvor vi fant færre enn tre eremittlarver. Lokalitetene var i varierende grad mulig å undersøke, og hulhetene var i ikke i alle tilfeller tilgjengelige for å undersøkes.
 
 | Nr | Kommune | Lokalalitet | Antall innsamlet | Dato | Tid | Art |
 |---:|---|---|---:|---|---|---|
@@ -312,43 +300,62 @@ Det ble samlet inn totalt 11 larver av eremitt fra Sverige fra sju lokaliteter (
 
 : Innsamlede individer ev eremitt fra Sverige i 2026. {#tbl-innsamlet-eremitt}
 
-<!--# Skjema for vurdering av utsettingslokaliteter kan gå inn her. -->
-<!--# Kommentar (Ruben E. Roos): @Anders Endrestøl Skal vi fylle ut denne for en av lokalitetene vi har kjennskap til? Jeg gir et forslag for Danmark NR, så kan du fylle ut det samme for Tønsberg? -->
-<!--# Kommentar (Anders Endrestøl): Ja - da kanskje for Søndre Berg? Men det er fryktelig å sitte på toget med det, siden jeg må inn på diverse kart og sider, og nettet er veldig ustabilt. -->
-<!--# Kommentar (Ruben E. Roos) til årsmiddeltemperaturen: @Anders Endrestøl Jeg spurte KI gjøre dette så ta det med en klype salt. For Tønsberg ga den 7,3 °C for perioden 1991–2020 -->
+<!--# Kommentar (Ruben E. Roos) til «Ikke undersøkt»: @Anders Endrestøl Vil du legge til larvene fra Danmark og individet fra Italia her også? -->
+<!--# Kommentar (Anders Endrestøl): Nja - passer ikke helt formatet - kan vel bare stå som det gjør i teksten Jeg kan evnt legge til et par geografiske detaljer. -->
 
-| Habitatvariabler | Kvantitativ vurdering | Kvalitativ vurdering | Kommentar |
-|---|---|---|---|
-| Lokalitetesnavn: | | Danmark Naturreservat | |
-| Dato: | | 2025 (Roos et al. in prep) | |
-| Observatør: | | Ruben E. Roos | |
-| Bilder: | | Se @fig-danmark-eremitt. | |
-| Areal (fra kart) | 0 = svært liten, 1 = liten, 2 = middels, 3 = stor | Ca. 14000 m^2^ | Naturreservatet er omtrent 14 daa, men de fleste hule eiker befinner seg i sør(vestre) del. |
-| Naturtype(r) | | NA-TK01 Semi-naturlig eng, semi-naturlig eng med åpent tresjikt, NO-XH hult lauvtre. | Området består av gjengrodd hagemark, og frisk gjengroings/edelløvskog i nordre del. I tillegg inngår hule eiker. |
-| Naturbase ID | | BN00050187 | |
-| Årsmiddeltemperatur (fra kart) | | 6,5 °C for perioden 1991–2020, basert på Meteorologisk institutts KlimGrid-data med 1 km romlig oppløsning | |
-| Eksposisjon (fra kart) | | Hovedsakelig vest | |
-| Antall hule trær per treslag | | Eik: 29 trær inngår utvalgt naturtype «hule eiker», av disse er 17 registrert med synlig hulrom. Ask: 0. Spisslønn: 0. Lind: 0. Hestekastanje: 0. Annet: 0. | |
-| Antall rekruteringstrær per treslag\* | | Eik: 42 eiker med omkrets på 90 cm eller mer, mindre eiker finnes men er ikke kartlagt. Ask: 1-2. Spisslønn: 0. Lind: 0. Hestekastanje: 0. Annet: 0. | |
-| Antall trær allerede vurdert som egnet | | 2-3 | Mange trær oppfyller allerede krav om hulrom, men mange av disse står veldig gjengrodd slik at bare noen få trær vurderes som egnet akkurat nå. |
-| Metapopulasjonpotensial / konnektivitet | 0 = svært lite, 1 = liten, 2 = middels, 3 = stort | | Dette vurderes som stort der det finnes flere store, hule eiketrær i reservatet, innen rimelig avstand fra hverandre. I tillegg finnes det flere store (250 – 450 cm omkrets) eiker med hulrom på omkringliggende åkerholmer, innen 1 km fra lokaliteten. |
-| Helhetlig inntrykk - egnethet nå | 0 = Dårlig; 1 = Mindre godt; 2 = Godt; 3 = Svært godt | | Helhetlig inntrykk vurderes som godt. Det store skjøtselsbehovet og opphørt beite trekker ned. Det er i tillegg usikker om årsmiddeltemperaturen er noe lavere enn optimalt for eremitt. |
-| **Skjøtselsbehov og behov for andre forvaltningstiltak** | | | |
-| Gjenvekst (kratt) - antall/andel av trærne med behov? | | Dekning av busker (<200 cm) rundt eikene er høyt, i gjennomsnitt 43,8 % for alle registrerte trær. | |
-| Gjenvekst (gjengroingstrær) - antall/andel av trærne med behov? | | Dekning av gjenveksttrær (> 200 cm høyde) er relativt lav, i gjennomsnitt 2,8 % for alle registrerte trær. | |
-| Behov for krattrydding | | De fleste eiker har behov for krattrydding. | |
-| Behov for fristilling | | Gjengroingstrær er en mindre utfordring på lokaliteten, men enkelttrær kan ha behov for fristilling. Nordre del var tidligere beitemark, men er nå frisk edellauvskog uten forekomst av grove (eike)trær. Det er svært lite oppslag av gran på lokaliteten. | |
-| Muligheter for veteransiering | | Det finnes mange trær av mindre størrelse som vil kunne egne seg for veteraniseringstiltak. | |
-| Andre skjøtselsbehov (beskjæring, styving, bardunering, kronesikring) | | Det er ingen behov for beskjæring eller bardunering av eikene. Ingen av trærne bærer preg av tidligere styving. Det er lite ferdsel i området, så behovet for beskjæring pga. sikkerhet vurderes som liten. | |
-| Andre tiltak | | Gjenoppretting av beite ville vært svært positivt. | |
-| Helhetlig inntrykk - egnethet etter tiltak | 0 = Dårlig; 1 = Mindre godt; 2 = Godt; 3 = Svært godt | | Etter fristilling (og gjeninnført beite) vurderes lokaliteten som svært godt egnet, forutsatt at klimaet på lokaliteten tilfredsstiller eremittens habitatkrav. |
-| **Logistikk, implementering** | | | |
-| Vernestatus | | Lokaliteten er vernet som naturreservat. Hule eiker, også utenfor reservatet, inngår utvalgt naturtype hule eiker. Aktiviteter i reservatet vil kreve tillatelse fra forvaltningsmyndighetene. | |
-| Grunneierforhold | | Privat | |
-| Adgang | | Adgang over åker (på vinter) fra Froen gård/Frogn Kirke i nord, eller via traktorvei fra Nordre Horgen gård i sør. | |
-| Forstyrrelser/negative påvirkningsfaktorer | | Utenom vanlig jordbruksaktivet er det lite forstyrrelse på lokaliteten. | |
+Resultater av vurderingen av Søndre Berg eikehage og Danmark naturreservat gjengis i @tbl-vurdering-eremitt. Begge lokaliteter har god forekomst av store, gamle, og hule eiketrær, men tilstanden på Søndre Berg vurderes som bedre der området beites aktivt. Dette medfører at eikene står fritt og soleksponert, som vil gi et bedre mikroklima for eremitt. I Danmark naturreservat har beite opphørt, og hagemarken er i kraftig gjengroing. Lokaliteten vurderes imidlertid som svært egnet hvis skjøtselstiltak reduserer gjengroingen. Årsmiddeltemperaturen er noe lavere i Danmark naturreservat, men det er ukjent om dette er for lavt for eremitt. Temperaturloggere er installert direkte på trærne i tilknytning til et annet prosjekt, og vil kunne gi informasjon om temperaturen på levestedet til eremitt [@roos_2026].
 
-: Feltskjema for vurdering av arealer som potensielle utsettingslokaliteter for eremitt *Osmoderma eremita*. \*Hvis mange individer, bruk kvantitativ estimat. {#tbl-feltskjema-eremitt tbl-colwidths="[22,18,35,25]"}
+| **Lokalitetsnavn** | Søndre Berg eikehage, Tønsberg kommune | Danmark naturreservat, Frogn kommune |
+|---|---|---|
+| **Dato** | 26.09.2026 | 2025 |
+| **Observatør** | AE | RER |
+| **Bilder** | Se @fig-sondreberg-eremitt | Se @fig-danmark-eremitt |
+| **Areal_kvantitativ** | 35 222 | 14 000 |
+| **Areal_kvalitativ** | Stor | Stor |
+| **Areal_kommentar** | Dette er eikehagen isolert sett, men den henger naturlig sammen med eikeskog videre mot Tomsbakken | Naturreservatet er omtrent 14 daa, men de fleste hule eiker befinner seg i sør(vestre) del. |
+| **Naturtype** | Hagemark, NA-TK01 Semi-naturlig eng, semi-naturlig eng med åpent tresjikt, NO-XH hult lauvtre. | Hagemark, NA-TK01 Semi-naturlig eng, semi-naturlig eng med åpent tresjikt, NO-XH hult lauvtre. |
+| **Naturtype_kommentar** | Delvis aktivt beite | Området består av gjengrodd hagemark, og frisk gjengroings/edelløvskog i nordre del. I tillegg inngår hule eiker. |
+| **Naturbase_id** | NINFP2110063922 | BN00050187 |
+| **Årsmiddeltemperatur** | 7,3 °C for perioden 1991–2020, basert på Meteorologisk institutts KlimGrid-data med 1 km romlig oppløsning | 6,5 °C for perioden 1991–2020, basert på Meteorologisk institutts KlimGrid-data med 1 km romlig oppløsning |
+| **Eksposisjon** | Sørvest | Hovedsakelig vest |
+| **Eik_hule** | 41 | 17 |
+| **Eik_rekruttering** | Få små trær her og kun tre eiketrær mindre enn én meter i omkrets. Få hundre meter til område med veteraniseringsforsøk på eik. | \>42 |
+| **Eik_naturtype** | 89 | 29 |
+| **Ask_hule** | 0? (døde asketrær etter askskuddsyke) | 0 |
+| **Ask_rekruttering** | 0 | 2 |
+| **Spisslønn_hule** | 0 | 0 |
+| **Spisslønn_rekruttering** | 0 | 1 |
+| **Lind_hule** | 0 | 0 |
+| **Lind_rekruttering** | 0 | 0 |
+| **Kastanje_hule** | 0 | 0 |
+| **Kastanje_rekruttering** | 0 | 0 |
+| **Øvrig_hule** | 0 | 0 |
+| **Øvrig_rekruttering** | 0 | 0 |
+| **Trær_egnet** | Svært mange trær er allerede direkte egnet som habitat for eremitt. | 2-3 trær vurderes som egnet akkurat nå. |
+| **Trær_kommentar** |  | Mange trær oppfyller allerede krav om hulrom, men mange av disse står veldig gjengrodd slik at bare noen få trær vurderes som egnet akkurat nå. |
+| **Metapopulasjon_potensial** | Stor | Stor |
+| **Metapopulasjon_kommentar** | Mange hule eiker, også i nærstående områder mot Tomsbakken. Videre også mot Gullkronene. Også eget felt med veteraniseringsforsøk på eik i nærheten. | Dette vurderes som stort der det finnes flere store, hule eiketrær i reservatet, innen rimelig avstand fra hverandre. I tillegg finnes det flere store (250 – 450 cm omkrets) eiker med hulrom på omkringliggende åkerholmer, innen 1 km fra lokaliteten. |
+| **Helhetlig_inntrykk_nå** | Svært godt | Godt |
+| **Helhetlig_inntrykk_nå_kommentar** | Trolig Norges beste eikehage med et høyt antall hule trær og rødlistede biller knyttet til hul eik. | Helhetlig inntrykk vurderes som godt. Det store skjøtselsbehovet og opphørt beite trekker ned. Det er i tillegg usikker om årsmiddeltemperaturen er noe lavere enn optimalt for eremitt. |
+| **Kratt_antall** | \- | \- |
+| **Gjenvekst_antall** | \- | \- |
+| **Krattrydding_behov** | Det er lite behov for fristilling her. Man har allerede fjernet noe kratt, og det er aktivt beite her. | De fleste eiker har behov for krattrydding. Dekning av busker (\< 200 cm) rundt eikene er høyt, i gjennomsnitt 43,8 % for alle registrerte trær. |
+| **Fristilling_behov** | Det er lite behov for fristilling her. Man har allerede fjernet noe bartrær, og det er aktivt beite her. | Gjengroingstrær er en mindre utfordring på lokaliteten, men enkelttrær kan ha behov for fristilling. Nordre del var tidligere beitemark, men er nå frisk edellauvskog uten forekomst av grove (eike)trær. Det er svært lite oppslag av gran på lokaliteten. Dekning av gjenveksttrær (\> 200 cm høyde) er relativt lav, i gjennomsnitt 2,8 % for alle registrerte trær. |
+| **Veteranisering_potensial** | Tilstede | Det finnes mange trær av mindre størrelse som vil kunne egne seg for veteraniseringstiltak. |
+| **Skjøtsel_annet** | En del av de store trærne bør overvåkes av arborist. Flere store trær har veltet de siste årene, og man bør vurdere kronereduksjon eller bardunering av store svake greiner for å sikre trærne høy overlevelse. Der hvor stubber eller veltede trær får eksponert muld, kan denne samles opp og benyttes til habitatforsterkende tiltak lokalt i andre hulheter. | Det er ingen behov for beskjæring eller bardunering av eikene. Ingen av trærne bærer preg av tidligere styving. Det er lite ferdsel i området, så behovet for beskjæring pga. sikkerhet vurderes som liten. Gjenoppretting av beite ville vært svært positivt. |
+| **Helhetlig_inntrykk_etter** | Svært godt | Etter fristilling (og gjeninnført beite) vurderes lokaliteten som svært godt egnet, forutsatt at klimaet på lokaliteten tilfredsstiller eremittens habitatkrav. |
+| **Vernestatus** | Området er ikke vernet, men det er kulturminner her, samt en stor andel utvalgt naturtype i form av hul eik. | Lokaliteten er vernet som naturreservat. Hule eiker, også utenfor reservatet, inngår i utvalgt naturtype hule eiker. Aktiviteter i reservatet vil kreve tillatelse fra forvaltningsmyndighetene. |
+| **Grunneierforhold** | Det er statsbygg som er grunneier | Privat |
+| **Adgang** | Det går en natursti gjennom området, men tilgang fra fengselets område krever tillatelse. | Adgang over åker (på vinter) fra Froen gård/Frogn Kirke i nord, eller via traktorvei fra Nordre Horgen gård i sør. |
+| **Forstyrrelser** | Ingen aktuelle | Utenom vanlig jordbruksaktivitet er det lite forstyrrelse på lokaliteten. |
+
+: Uitfyllt vurderingsskjema for Søndre Berg eikehage og Danmark naturreservat {#tbl-vurdering-eremitt tbl-colwidths="[24,38,38]"}
+
+```{r fig-sondreberg-eremitt}
+#| fig-cap: 'Hul eik i Søndre Berg eikehage. Foto: Anders Endrestøl/NINA.'
+#| code-summary: 'Kode for figur.'
+include_graphics("img/sondre_berg_hul_eik.jpg")
+```
 
 ```{r fig-danmark-eremitt}
 #| fig-cap: 'Hul eik i Danmark Naturreservat. Det er mye oppskudd av ask rundt trærne. Foto: Ruben E. Roos/NINA.'
@@ -360,8 +367,6 @@ include_graphics("img/danmark_nr.jpg")
 
 ### 7.1 Hva viser årets resultater
 
-<!--# Kommentar (Ruben E. Roos): @Anders Endrestøl Tenker at her må vi bare si at det ikke er noen resultater for det genetiske, og at vurdering av lokaliteter er mulig, men at det trengs å sammenligne flere lokaliteter (også I sverige?) -->
-
 Resultatene fra årets prosjekt angående eremitt består først og fremst at vi har fått sikret et viktig materiale for populasjonsgenetiske analyser. Samtidig vil det være veldig verdifullt å få samlet inn enda mer materiale fra andre deler av utbredelsesområdet.
 
 ### 7.2 Anbefaling for videreføring
@@ -369,6 +374,8 @@ Resultatene fra årets prosjekt angående eremitt består først og fremst at vi
 Vi anbefaler at man fortsetter å samle inn individer av eremitt for genetiske undersøkelser, ideelt sett gjennom internasjonale samarbeidspartnere, med sikte på en større populasjonsgenetisk analyse av så stor del av utbredelsesområdet som mulig.
 
 I 2025 ble det levert inn et individ av eremitt fra Norge til Earth BioGenome (EBP-Nor) som forhåpentligvis vil få laget en genomsammenstilling av dette i løpet av 2027. Da vil grunnlaget være lagt for å gjøre en helgenomsekvensering av det innsamlede (og nytt) materiale for å få undersøkt artens genetiske variasjon lokalt, nasjonalt og internasjonalt.
+
+Vi anbefaler videre at flere potensielle bevaringsutsettingslokaliteter vurderes. Hvis det er behov for skjøtsel på lokaliteten, bør det utarbeides og gjennomføres en skjøtselsplan før eremitt settes ut.
 
 ## 8. Referanser
 
@@ -382,6 +389,58 @@ I 2025 ble det levert inn et individ av eremitt fra Norge til Earth BioGenome (E
 -   Software: Niccolò Cantu
 
 <!--# <MeRIT attribution> -->
+
+## Vedlegg 1. Feltskjema for lokalitetsvurderinger for eremitt {#vedlegg-1}
+
+Vedlegg 1. Feltskjema for lokalitetsvurdering for eremitt.
+
+**Feltskjema for vurdering av arealer som potensielle utsettingslokaliteter for eremitt *Osmoderma eremita***
+
+|  |  |
+|---|---|
+| Lokalitetesnavn: |  |
+| Dato: |  |
+| Observatør: |  |
+| Bilder: |  |
+
+| Habitatvariabler | Kvantitativ vurdering | Kvalitativ vurdering | Kommentar |
+|---|---|---|---|
+| Areal (fra kart) | m^2^ | 0 = svært liten, 1 = liten, 2 = middels, 3 = stor |  |
+| Naturtype(r) |  |  |  |
+| Naturbase ID |  |  |  |
+| Årsmiddeltemperatur (fra kart) |  |  |  |
+| Eksposisjon (fra kart) |  |  |  |
+
+|  | Eik | Ask | Spisslønn | Lind | Hestekastanje | Annet |
+|---|---|---|---|---|---|---|
+| Antall hule trær per treslag |  |  |  |  |  |  |
+| Antall rekruteringstrær per treslag\* |  |  |  |  |  |  |
+
+\*Hvis mange individer, bruk kvantitativ estimat
+
+|  |  | Kommentar |
+|---|---|---|
+| Antall trær allerede vurdert som egnet |  |  |
+| Metapopulasjonpotensial / konnektivitet | 0 = svært lite, 1 = liten, 2 = middels, 3 = stort |  |
+| Helhetlig inntrykk - egnethet nå | 0 = Dårlig; 1 = Mindre godt; 2 = Godt; 3 = Svært godt |  |
+
+| **Skjøtselsbehov og behov for andre forvaltningstiltak** |  |
+|---|---|
+| Gjenvekst (kratt) - antall/andel av trærne med behov? |  |
+| Gjenvekst (gjengroingstrær) - antall/andel av trærne med behov? |  |
+| Behov for krattrydding |  |
+| Behov for fristilling |  |
+| Muligheter for veteransiering |  |
+| Andre skjøtselsbehov (beskjæring, styving, bardunering, kronesikring) |  |
+| Andre tiltak |  |
+| Helhetlig inntrykk - egnethet etter tiltak | 0 = Dårlig; 1 = Mindre godt; 2 = Godt; 3 = Svært godt |
+
+| **Logistikk, implementering** |  |
+|---|---|
+| Vernestatus |  |
+| Grunneierforhold |  |
+| Adgang |  |
+| Forstyrrelser/negative påvirkningsfaktorer |  |
 
 :::: {.content-visible when-format="html"}
 ::: {.callout-tip collapse="true"}

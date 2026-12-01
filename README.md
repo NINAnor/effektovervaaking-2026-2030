@@ -27,7 +27,7 @@ In the order they appear in the book.
 | [Klippeblaavinge](Klippeblaavinge/) | Klippeblåvinge (*Scolitantides orion*) | ✔ |
 | [Prikkrutevinge](Prikkrutevinge/) | Prikkrutevinge (*Melitaea cinxia*) | ✔ |
 | [Tronderlav](Tronderlav/) | Trønderlav (*Erioderma pedicellatum*) | ✔ |
-| [Eremitt](Eremitt/) | Eremitt (*Osmoderma eremita*) | ✔ draft |
+| [Eremitt](Eremitt/) | Eremitt (*Osmoderma eremita*) | ✔ |
 | [Rod-skogfrue](Rod-skogfrue/) | Rød skogfrue (*Cephalanthera rubra*) | ✔ |
 | [Svartkurle](Svartkurle/) | Svartkurle (*Nigritella nigra*) | ✔ |
 | [Trondertorvmose](Trondertorvmose/) | Trøndertorvmose (*Sphagnum troendelagicum*) | ✔ |
