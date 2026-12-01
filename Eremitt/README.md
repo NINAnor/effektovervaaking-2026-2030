@@ -334,7 +334,7 @@ informasjon om temperaturen på levestedet til eremitt (Roos mfl. 2026).
 
 <div id="tbl-vurdering-eremitt">
 
-Tabell 2: Uitfyllt vurderingsskjema for Søndre Berg eikehage og Danmark
+Tabell 2: Utfylt vurderingsskjema for Søndre Berg eikehage og Danmark
 naturreservat
 
 | **Lokalitetsnavn** | Søndre Berg eikehage, Tønsberg kommune | Danmark naturreservat, Frogn kommune |

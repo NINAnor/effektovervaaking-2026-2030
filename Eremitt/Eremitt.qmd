@@ -349,7 +349,7 @@ Resultater av vurderingen av Søndre Berg eikehage og Danmark naturreservat gjen
 | **Adgang** | Det går en natursti gjennom området, men tilgang fra fengselets område krever tillatelse. | Adgang over åker (på vinter) fra Froen gård/Frogn Kirke i nord, eller via traktorvei fra Nordre Horgen gård i sør. |
 | **Forstyrrelser** | Ingen aktuelle | Utenom vanlig jordbruksaktivitet er det lite forstyrrelse på lokaliteten. |
 
-: Uitfyllt vurderingsskjema for Søndre Berg eikehage og Danmark naturreservat {#tbl-vurdering-eremitt tbl-colwidths="[24,38,38]"}
+: Utfylt vurderingsskjema for Søndre Berg eikehage og Danmark naturreservat {#tbl-vurdering-eremitt tbl-colwidths="[24,38,38]"}
 
 ```{r fig-sondreberg-eremitt}
 #| fig-cap: 'Hul eik i Søndre Berg eikehage. Foto: Anders Endrestøl/NINA.'
