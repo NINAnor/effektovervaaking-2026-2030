@@ -1,6 +1,6 @@
 # Trønderlav (*Erioderma pedicellatum*)
 Mathias Andreasen, Ruben Erik Roos, Björn Nordén
-2026-11-20
+2026-12-01
 
 - [Oppsummering](#oppsummering)
 - [English summary](#english-summary)
@@ -92,12 +92,14 @@ Tegningfallet. Analysene viste negativ arealutvikling med 95 %
 konfidensintervall under null ved Nekfallet, Sagåa og Flatdalsåsen.
 Ingen nye thalli ble påvist ved søk på forsøkslokalitetene.
 
+<!--# Björn Nordén (Word-kommentar til «korrigert trevis sum»): «Vad är det?» -->
+
 Mikroklimaet varierte mellom lokalitetene, men tilgjengelige data viste
 ingen enkel sammenheng mellom høy luftfuktighet og overlevelse.
 Ufullstendige loggerdata og ulike etableringsår begrenser tolkningen.
 Sammenligningen med den historiske forekomsten ved Solem i Trøndelag gir
 ytterligere perspektiv, men årsaken til at trønderlav ikke lenger er
-gjenfunnet der, er ukjent.
+gjenfunnet der, er ikke fullt ut belyst.
 
 I 2026 ble det samlet inn materiale til dyrkningsforsøk og ti thalli til
 planlagt helgenomsekvensering. Foreløpige soppkulturer er etablert, mens
@@ -129,7 +131,8 @@ The microclimate varied between sites, but the available data showed no
 simple relationship between high air humidity and survival. Incomplete
 logger data and different start years limit the interpretation. The
 comparison with the historical site at Solem in Trøndelag adds
-perspective, but why the species has not been refound there is unknown.
+perspective, but why the species has not been refound there has not been
+fully explored.
 
 In 2026, material was collected for cultivation experiments, and ten
 thalli were collected for planned whole-genome sequencing. Preliminary
@@ -142,8 +145,8 @@ monitoring of the population and the glue experiments.
 
 ## 1. Innledning
 
-Trønderlav (*Erioderma pedicellatum*) er vurdert som kritisk truet (CR)
-i Norge (Haugan mfl. 2021). Arten forekom tidligere i Trøndelag og i
+Trønderlav *Erioderma pedicellatum* er vurdert som kritisk truet (CR) i
+Norge (Haugan mfl. 2021). Arten forekom tidligere i Trøndelag og i
 Värmland i Sverige, men er i dag bare kjent fra én gjenværende europeisk
 lokalitet, Tegningfallet i Rendalen. Utenfor Europa forekommer den
 spredt i Nord-Amerika og på Kamtsjatka (Scheidegger 2003; Anderson mfl.
@@ -203,9 +206,10 @@ lokalitetene som følge av variasjoner i mikroklima, greinkjemi og
 mekanisk belastning. Direkte liming kan redusere tap av thalli
 sammenlignet med nett, men dette må undersøkes nærmere. På lengre sikt
 er nyetablering avgjørende for å dokumentere at selvopprettholdende
-bestander kan etableres. Genomiske undersøkelser og studier av
-cyanobionten forventes å bidra med viktig kunnskap om genetisk
-variasjon, reproduksjon og mulige begrensninger for nyetablering.
+bestander kan etableres. Genomiske undersøkelser og studier av både
+mycobionten og cyanobionten forventes å bidra med viktig kunnskap om
+genetisk variasjon, reproduksjon og mulige begrensninger for
+nyetablering.
 
 **Hypoteser.** På bakgrunn av tidligere undersøkelser og resultatene fra
 overvåkingen er følgende hypoteser formulert for det videre arbeidet:
@@ -221,17 +225,16 @@ overvåkingen er følgende hypoteser formulert for det videre arbeidet:
   redusere tap sammenlignet med nett under ellers like forhold.
 - **H4. Cyanobiont:** Nyetablering fra ascosporer er mer sannsynlig der
   en kompatibel cyanobiont er tilgjengelig på eller nær vertsgreinene.
-- **H5. Paringssystem:** Mykobionten kan være homothallisk. Dersom den
-  er heterothallisk, kan begrenset tilgang på kompatible paringstyper
-  hemme kjønnet formering.
+- **H5. Paringssystem:** Mykobionten er homothallisk. Dersom den er
+  heterothallisk, kan begrenset tilgang på kompatible paringstyper hemme
+  kjønnet formering.
 - **H6. Genetisk variasjon:** Den gjenværende norske bestanden har lav
   genetisk variasjon, mens historisk isolerte populasjoner kan ha vært
   genetisk forskjellige.
-- **H7. Fylogeografi (utforskende):** Mykobionten kan være genetisk
-  nærmere beslektet mellom Europa og Newfoundland enn mellom Europa og
-  de pacifiske forekomstene. Dette er foreløpig ikke dokumentert og må
-  undersøkes uavhengig av tidligere studier av cyanobionten (Cornejo
-  mfl. 2016).
+- **H7. Fylogeografi:** Mykobionten er genetisk nærmere beslektet mellom
+  Europa og Newfoundland enn mellom Europa og de pacifiske forekomstene.
+  Dette er foreløpig ikke dokumentert og må undersøkes uavhengig av
+  tidligere studier av cyanobionten (Cornejo mfl. 2016).
 
 ## 3. Overvåkingslokalitetene
 
@@ -284,7 +287,7 @@ etablert 14.–18. august ved Nekfallet og Gulsvikelvi, med Tegningfallet
 som kontroll (<a href="#fig-epoksylim" class="quarto-xref">Figur 2</a>).
 
 Det ble i tillegg gjennomført dyrkningsforsøk med mykobionten ved NINA
-Oslo og isoleringsforsøk med cyanobionten ved NIVA i samarbeid med NINA.
+Oslo og isoleringsforsøk med cyanobionten ved NINA i samarbeid med NIVA.
 Innsamling til genomiske undersøkelser og forespørsler om lån av
 herbariemateriale ble påbegynt. Feltarbeidet inngår i oppdraget for
 Statsforvalteren i Innlandet, mens analyser og forberedende
@@ -448,11 +451,6 @@ Gjentatte lokalitetsverdier i regnearket er ikke behandlet som
 uavhengige vannprøver. Greinkjemi fra 2024 er holdt atskilt fra
 elvevann. Statistiske tester av kjemiforskjellene er ikke gjennomført.
 
-Analyseskriptene ligger i
-[`code/`](https://github.com/NINAnor/effektovervaaking-2026-2030/tree/main/Tronderlav/code)
-på GitHub (`01_Data cleaning.qmd`, `02_Climate data and figures.qmd` og
-`03_Thallus growth analyses.qmd`).
-
 ## 6. Resultater
 
 ### 6.1 Bestandsovervåking ved Tegningfallet
@@ -613,8 +611,7 @@ av forskjellene mellom lokalitetene statistisk signifikante.
 
 Tabell 6: Modellert prosentvis endring i thallusareal per år gjennom
 2026 med 95 % konfidensintervall (KI). Verdiene er tilbake-transformert
-fra logaritmisk skala og gjelder hele observasjonsperioden
-(code/03_Thallus growth analyses.qmd).
+fra logaritmisk skala og gjelder hele observasjonsperioden.
 
 <div class="cell-output-display">
 
@@ -849,8 +846,9 @@ Tolkningen er begrenset av at klimaperiodene ikke er fullstendig
 sammenfallende, at datatap trolig ikke er tilfeldig, og at overlevelsen
 er akkumulert fra ulike utsettingsår (2021 og 2023). Målinger på ulike
 loggere kan ikke uten videre sidestilles, og forsøket omfatter bare seks
-lokaliteter med flere thalli innen samme lokalitet og nett.
-Substratforhold, vannføring, mekanisk belastning, opprinnelig
+lokaliteter med flere thalli innen samme lokalitet og nett. I tillegg er
+det trolig betydelige variasjoner i klimaforhold innenfor samme
+lokalitet. Substratforhold, vannføring, mekanisk belastning, opprinnelig
 thallustilstand og andre ukjente faktorer kan også påvirke resultatene.
 En statistisk undersøkelse av miljøvariablenes betydning for både
 overlevelse og arealendring bør prioriteres ved videreføring, med felles
@@ -861,7 +859,7 @@ gjentatte målinger og avhengighet innen lokalitet.
 
 I perioden 14.–18. august 2026 ble 30 thalli translokert med epoksylim,
 fordelt med 15 ved Nekfallet og 15 ved Gulsvikelvi, samt 15 ved
-Tegningfallet som kontroll. Materialet bestod av naturlig nedfalne
+Tegningfallet som kontroll. Materialet bestod av naturlig nedfalte
 thalli innsamlet ved Tegningfallet. Thalliene ble festet på merkede
 ID-punkter ved greiner i fossesprutsonen og fotografert. Det var
 opprinnelig ønskelig med flere individer, men tilgangen på nedfalt
@@ -880,6 +878,8 @@ Nettforsøkene ved Eldåa, Sagåa og Flatdalsåsen ble avsluttet i 2026.
 Gjenlevende thalli ble fotografert før nett og øvrig forsøksutstyr ble
 fjernet; innsamlet materiale ble tatt vare på for mulig videre bruk.
 Loggerdata ble lastet ned før utstyret ble fjernet.
+
+<!--# Ruben (Word-kommentar til «Eldåa»): «Eldåa ligner veldig Tegningfallet når man tenker på klima (i hvert fall de variablene som er målt). Må det redegjøres hvorfor vi valgte å avslutte akkurat denne lokaliteten. Kan vi vurdere å prøve med liming der i 2027?» Mathias: «Ja, lokaliteten burde gjenoptas.» «Jeg legger til en mening i kapittelet "annbefaling om videreføring" i seksjonen som omhandler klimadata» -->
 
 ### 6.8 Genetikk, kultivering og herbariemateriale
 
@@ -913,9 +913,9 @@ en masterstudent til prosjektet; alternativt vurderes et avgrenset
 arbeid med helgenomsekvensering i samarbeid med UiO. Målet er oppstart i
 2027.
 
-Det er etablert kontakt med kurator ved Oslo fungarium (O), og
-forespørsler om utlån av historiske og geografisk spredte belegg er
-sendt til aktuelle utenlandske fungarier. Eventuelt mottatt materiale må
+Det er etablert kontakt med kurator ved Oslo fungarium, og forespørsler
+om utlån av historiske og geografisk spredte belegg er sendt til
+aktuelle utenlandske fungarier. Eventuelt mottatt materiale må
 dokumenteres i en prøveliste før analyser.
 
 <!--# FYLL INN: liste over kontaktede fungarier, etterspurte belegg og faktisk mottatt materiale når denne er tilgjengelig. -->
@@ -927,14 +927,7 @@ gjennomført. Morfologiske observasjoner av *Rhizonema*-lignende
 filamenter (jf. Masumoto og Degawa 2022) er ikke genetisk bekreftelse på
 at trønderlavens cyanobiont er til stede.
 
-### 6.9 Survey123 og standardisert datainnsamling
-
-Survey123 ble ikke etablert eller tatt i bruk som registreringsløsning i
-2026. Alle feltdata ble fortsatt samlet i skjemaet som tidligere var
-utviklet for overvåkingen. Utvikling og kvalitetssikring av en framtidig
-digital løsning gjenstår. Det foreligger ingen dokumentert import av
-eldre overvåkingsdata til Survey123. Den planlagte leveransen om
-standardisert digital datainnsamling er dermed ikke gjennomført i 2026.
+<!--# Ruben (Word-kommentar): «Foreslår å fjerne dette her» – avsnitt 6.9 om Survey123 er fjernet. -->
 
 ## 7. Oppsummering
 
@@ -962,10 +955,10 @@ brukes som direkte mål på kjemiske forhold på greinene.
 
 **Mekanisk tap og festemetode (H3).** Nekfallet har lav overlevelse til
 tross for høy luftfuktighet, og mekanisk belastning fra vind eller
-fossesprøyt er en mulig forklaring. Årsaken er ikke testet direkte.
-Fragmentering kan dessuten påvirke målt thallusareal. De nye
-limforsøkene ble først etablert i august 2026 og kan ennå ikke brukes
-til å vurdere om epoksylim gir lavere tap enn nett.
+fossesprøyt er en mulig forklaring. Fragmentering kan dessuten påvirke
+målt thallusareal. De nye limforsøkene ble først etablert i august 2026
+og kan ennå ikke brukes til å vurdere om epoksylim gir lavere tap enn
+nett.
 
 **Nyetablering (H4).** Ingen nyetablerte thalli ble påvist på
 translokasjonslokalitetene, men svært tidlige stadier kan være oversett.
@@ -973,15 +966,15 @@ Det er uavklart om en kompatibel cyanobiont er tilgjengelig på
 lokalitetene; morfologiske observasjoner er ikke tilstrekkelige for
 artsbekreftelse. Ved Solem i Trøndelag er trønderlav heller ikke
 gjenfunnet i senere år, til tross for relativt høy målt luftfuktighet i
-2026. Dette viser ikke hvorfor arten gikk tilbake der, og dagens
-målinger kan ikke brukes til å rekonstruere tidligere miljøforhold.
+2026. Dette viser ikke hvorfor arten har gått ut der, og dagens målinger
+kan ikke brukes til å rekonstruere tidligere miljøforhold.
 
 **Genetikk og reproduksjon (H5–H7).** Det er foreløpig ikke kjent om
 mykobionten er homothallisk eller heterothallisk, hvor stor genetisk
 variasjon den gjenværende bestanden har, eller hvordan historiske
-populasjoner er beslektet. Disse hypotesene kan derfor verken støttes
-eller avvises med årets data. Innsamlingen av ti thalli og samarbeidet
-som er etablert med UiO og NHM, gir et grunnlag for analyser fra 2027.
+populasjoner er beslektet. Innsamlingen av ti thalli og samarbeidet som
+er etablert med UiO og NHM, gir et godt grunnlag for videre analyser fra
+2027.
 
 **Foreløpig konklusjon.** Translokasjon kan opprettholde levende thalli
 i flere år, men ingen av de nye forsøkslokalitetene har foreløpig
@@ -1012,10 +1005,9 @@ definert forsøksdesign.
 
 **Helgenomsekvensering og reproduksjonsbiologi – hovedprioritet 2027
 (H5–H7).** De ti thalliene som ble samlet inn i 2026, og kontakten med
-UiO ved Inger Skrede danner grunnlaget for å starte genetiske
-undersøkelser i 2027. Muligheten for en masterstudent undersøkes,
-alternativt et mer avgrenset laboratoriearbeid. Det er behov for å
-avklare prøveomfang, institusjonelle roller og finansiering.
+UiO danner grunnlaget for å starte genetiske undersøkelser i 2027.
+Muligheten for en masterstudent undersøkes, alternativt et mer avgrenset
+laboratoriearbeid.
 
 Det anbefales helgenomsekvensering (*whole-genome sequencing*, WGS) med
 korte DNA-lesninger (*short-read sequencing*), tilpasset ferskere
@@ -1051,29 +1043,32 @@ kontrollerte forsøk med tilførsel av cyanobakteriesuspensjon til egnet
 greinmateriale vurderes. Eventuelle feltforsøk forutsetter dokumentert
 egnethet og nødvendige tillatelser.
 
-**Mikroklima, greinkjemi og statistiske analyser (H1–H3).**
+Eldåa **Mikroklima, greinkjemi og statistiske analyser (H1–H3).**
 Loggerfunksjon, batterier, kalibrering, nedlastingsdatoer og datatap bør
-dokumenteres systematisk. Målingene må sammenstilles over felles
-perioder, og manglende data skal rapporteres eksplisitt. Målinger av
-greinkjemi, herunder pH og om mulig basekationer, bør gjenopptas og
-holdes atskilt fra elvevannsmålinger. En videreutviklet statistisk
-analyse av miljøvariablenes betydning for overlevelse og arealendring
-bør prioriteres i 2027. Den bør undersøke temperatur, relativ
-luftfuktighet, lys og perioder med uttørking, med dokumentert
-datakvalitet og modeller som tar hensyn til gjentatte individmålinger og
-avhengighet innen nett og lokalitet. Antall uavhengige lokaliteter er
-lavt; resultatene må derfor rapporteres med effektstørrelser og
-usikkerhet, uten å tolke deskriptive sammenhenger som årsaksbevis. pH og
-konduktivitet i elvevann bør måles ved dokumenterte hydrologiske
-forhold. Den store konduktivitetsforskjellen ved Nekfallet mellom 2024
-og 2026 bør følges opp. Mulig vind- og fossesprøytbelastning bør
-undersøkes som en hypotese, ikke omtales som dokumentert årsak til tap.
+dokumenteres systematisk. Målinger må sammenlignes over felles perioder,
+med tydelig angivelse av manglende data. Greinkjemiske målinger av pH og
+om mulig basekationer bør gjenopptas og holdes atskilt fra
+elvevannsmålinger.
 
-**Datakvalitet og dokumentasjon.** Registreringer, fotomateriale og
-måledata bør samles i et etterprøvbart datagrunnlag. Avvik mellom
-publiserte 2025-tall og individdata må avklares. Survey123 bør først tas
-i bruk når skjemaet og overføringen av historiske data er
-kvalitetssikret.
+<!--# Ruben (Word-kommentar): «Dette er litt ordrik, kan det skrives kortere?» Mathias: «Ja, helt enig, Jeg har prøvd med en ny versjon.» -->
+
+I 2027 bør analyser av temperatur, luftfuktighet, lys og uttørking opp
+mot overlevelse og arealendring prioriteres. Datakvaliteten må
+dokumenteres, og modellene må håndtere gjentatte individmålinger og
+avhengighet innen nett og lokalitet. Få uavhengige lokaliteter krever
+rapportering av effektstørrelser og usikkerhet; sammenhenger må ikke
+tolkes som årsaksbevis.
+
+Elvevannets pH og konduktivitet bør måles under dokumenterte
+hydrologiske forhold. Konduktivitetsforskjellen ved Nekfallet mellom
+2024 og 2026 bør følges opp. Vind og fossesprøyt bør undersøkes som
+mulige årsaker til tap, uten å fremstilles som dokumenterte.
+
+Årets klimadata tilsier at Eldåa bør gjenopptas som
+translokasjonslokalitet med liming av thalli, etter grunneiers
+godkjenning.
+
+<!--# Ruben (Word-kommentar): «Nødvendig?» Mathias: «fjernet.» – avsnittet om datakvalitet og dokumentasjon er fjernet. -->
 
 Prioriteringene i
 <a href="#tbl-prioritet" class="quarto-xref">Tabell 10</a> følger
@@ -1106,6 +1101,8 @@ videreført uavhengig av rangeringen.
 </div>
 
 ## 8. Referanser
+
+<!-- {#refs} med fire kolon: ellers skjuler Quarto-boka referansene i kapittelet -->
 
 <div id="refs" class="references csl-bib-body hanging-indent">
 
