@@ -1,6 +1,6 @@
 # Prikkrutevinge (*Melitaea cinxia*)
 Ruben E. Roos, Anders Endrestøl
-2026-11-20
+2026-12-01
 
 - [Oppsummering](#oppsummering)
 - [English summary](#english-summary)
@@ -660,9 +660,10 @@ Norsk institutt for naturforskning.
 
 **CRediT statement**
 
-- Data collection: Ruben E. Roos, Victoria De Bruyn Trzebinski
+- Data collection: Ruben E. Roos, Victoria De Bruyn Trzebinski, Anders
+  Endrestøl
 - Data curation: Ruben E. Roos, Ida Marielle Mienna, Marianne Evju
-- Formal analysis: Ida Marielle Mienna, Ruben E. Roos
+- Formal analysis: Ida Marielle Mienna, Ruben E. Roos, Anders Endrestøl
 - Writing: Ruben E. Roos, Marianne Evju
 - Software: Niccolò Cantu
 

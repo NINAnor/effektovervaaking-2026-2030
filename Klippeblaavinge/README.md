@@ -1,6 +1,6 @@
 # Klippeblåvinge (*Scolitantides orion*)
 Ruben E. Roos, Anders Endrestøl, Andrew Møller Gray
-2026-11-20
+2026-12-01
 
 - [Oppsummering](#oppsummering)
 - [English summary](#english-summary)
@@ -151,8 +151,8 @@ Figur 1: Klippeblåvinge *Scolitantides orion*. Foto: Ruben E. Roos/NINA
 
 <img src="img/larver.jpg" style="width:70.0%" />
 
-Figur 2: Larver av klippeblåvinge på vertsplanten, på et blad av
-smørbukk *Hylotelephium maximum*. Foto: Ruben E. Roos/NINA
+Figur 2: Larver av klippeblåvinge på et blad av vertsplanten smørbukk
+*Hylotelephium maximum*. Foto: Ruben E. Roos/NINA
 
 </div>
 
@@ -172,9 +172,10 @@ forekomster, utbredelse, populasjonsstørrelse og relative svingninger i
 populasjonene over år.
 
 Formålet med effektovervåkingen på Fredriksten festning i Halden
-kommune, som startet i 2025, er å vurdere egnetheten av lokalitetene og
-bygge kunnskap om betydningen av ulike habitatkrav som bidrar til
-vellykket bevaringsutsetting av klippeblåvinge.
+kommune, som startet i 2025, er å vurdere egnetheten av lokalitetene,
+vurdere utviklingen av den utsatte populasjonen og bygge kunnskap om
+betydningen av ulike habitatkrav som bidrar til vellykket
+bevaringsutsetting av klippeblåvinge.
 
 ### 2.3 Forventninger
 
@@ -256,10 +257,10 @@ mot beite over vertsplanter, og utplanting av vertsplanter (Roos mfl.
 
 I tillegg ble det i 2020 satt i gang et avlsprogram for arten, og det
 ble i 2022 satt ut 100 larver ved Hovsbruddet (Jakobsen 2022).
-Utplantede vertsplanter ble ikke undersøkt i 2026, der de fleste hadde
-dødd. Fordi flere av tiltakene er blitt gjennomført på samme sted
-samtidig, har det ikke vært mulig å vurdere effekten av de individuelle
-tiltakene på klippeblåvingebestanden (Roos mfl. 2025).
+Utplantede vertsplanter ble ikke undersøkt i 2026. Fordi flere av
+tiltakene er blitt gjennomført på samme sted samtidig, har det ikke vært
+mulig å vurdere effekten av de individuelle tiltakene på
+klippeblåvingebestanden (Roos mfl. 2025).
 
 <div id="fig-steinbrudd-klippeblaavinge">
 
@@ -574,14 +575,18 @@ Foto: Ruben E. Roos/NINA.
 Det er svært viktig at bevaringsutsetting av klippeblåvinge følges opp
 med systematisk overvåking over flere år. Selve utsettingen kan sees som
 et delmål, der hovedmålet er å etablere en selvopprettholdende bestand
-som overlever og reproduserer uten gjentatte utsettinger. Funn av
-individer kort tid etter utsetting er et godt tegn, men ikke
-tilstrekkelig til å dokumentere at tiltaket har lykkes. Overvåkingen må
-også undersøke om arten gjennomfører livssyklusen på lokaliteten, i
-hvilken grad individer sprer seg til omkringliggende arealer, og om nye
-generasjoner bidrar til å opprettholde bestanden over tid. Det kan være
-nyttig å engasjere frivillige i dette arbeidet, for eksempel leting
-etter og kartfesting av voksne individer i flyveperioden.
+som overlever og reproduserer uten gjentatte utsettinger. Det er verdt å
+minne om at man i rødlistesammenheng krever at en populasjon er
+reproduserende i 10 år uten menneskelig hjelp (utsetting) foruten
+skjøtsel før den kan vurderes som etablert og tas med i
+rødlistevurderingen. Funn av individer kort tid etter utsetting er et
+godt tegn, men ikke tilstrekkelig til å dokumentere at tiltaket har
+lykkes. Overvåkingen må også undersøke om arten gjennomfører
+livssyklusen på lokaliteten, i hvilken grad individer sprer seg til
+omkringliggende arealer, og om nye generasjoner bidrar til å
+opprettholde bestanden over tid. Det kan være nyttig å engasjere
+frivillige i dette arbeidet, for eksempel leting etter og kartfesting av
+voksne individer i flyveperioden.
 
 Dersom en bestand ikke etablerer seg, kan det være vanskelig å
 identifisere årsakene. Uten genetiske undersøkelser er det blant annet
@@ -610,7 +615,7 @@ leveområder – avtale – 2026*. Rapport. Naturrestaurering AS.
 <div id="ref-elven_2021" class="csl-entry">
 
 Elven, H., K. Berggren, og L. Aarvik. 2021. *Sommerfugler: Vurdering av
-klippeblå-vinge *Scolitantides orion* for Norge. Rødlista for arter
+klippeblåvinge *Scolitantides orion* for Norge. Rødlista for arter
 2021*. Artsdatabanken.
 <https://lister.artsdatabanken.no/rodlisteforarter/2021/3293>.
 

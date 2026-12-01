@@ -228,7 +228,7 @@ include_graphics("img/klippeblåvinge.jpg")
 ```
 
 ```{r fig-larver-klippeblaavinge}
-#| fig-cap: 'Larver av klippeblåvinge på vertsplanten, på et blad av smørbukk *Hylotelephium maximum*. Foto: Ruben E. Roos/NINA'
+#| fig-cap: 'Larver av klippeblåvinge på et blad av vertsplanten smørbukk *Hylotelephium maximum*. Foto: Ruben E. Roos/NINA'
 #| code-summary: 'Kode for figur.'
 #| out-width: 70%
 include_graphics("img/larver.jpg")
@@ -244,7 +244,7 @@ Målsetning med tiltakene for klippeblåvinge er å sikre artens langsiktige ove
 
 Formålet med bestandsovervåkingen er å få kunnskap om artens forekomster, utbredelse, populasjonsstørrelse og relative svingninger i populasjonene over år.
 
-Formålet med effektovervåkingen på Fredriksten festning i Halden kommune, som startet i 2025, er å vurdere egnetheten av lokalitetene og bygge kunnskap om betydningen av ulike habitatkrav som bidrar til vellykket bevaringsutsetting av klippeblåvinge.
+Formålet med effektovervåkingen på Fredriksten festning i Halden kommune, som startet i 2025, er å vurdere egnetheten av lokalitetene, vurdere utviklingen av den utsatte populasjonen og bygge kunnskap om betydningen av ulike habitatkrav som bidrar til vellykket bevaringsutsetting av klippeblåvinge.
 
 ### 2.3 Forventninger
 
@@ -285,7 +285,7 @@ include_graphics("img/overberget_2025.jpg")
 
 For å bedre klippeblåvingenes bestandsutvikling, har det blitt gjennomført ulike skjøtselstiltak, bl.a. gjenåpning av gjengrodde steinbrudd (@fig-steinbrudd-klippeblaavinge), rydding av kratt, plassering av bur mot beite over vertsplanter, og utplanting av vertsplanter [@roos_2024; @roos_2025].
 
-I tillegg ble det i 2020 satt i gang et avlsprogram for arten, og det ble i 2022 satt ut 100 larver ved Hovsbruddet [@jakobsen_2022]. Utplantede vertsplanter ble ikke undersøkt i 2026, der de fleste hadde dødd. Fordi flere av tiltakene er blitt gjennomført på samme sted samtidig, har det ikke vært mulig å vurdere effekten av de individuelle tiltakene på klippeblåvingebestanden [@roos_2025].
+I tillegg ble det i 2020 satt i gang et avlsprogram for arten, og det ble i 2022 satt ut 100 larver ved Hovsbruddet [@jakobsen_2022]. Utplantede vertsplanter ble ikke undersøkt i 2026. Fordi flere av tiltakene er blitt gjennomført på samme sted samtidig, har det ikke vært mulig å vurdere effekten av de individuelle tiltakene på klippeblåvingebestanden [@roos_2025].
 
 ```{r fig-steinbrudd-klippeblaavinge}
 #| fig-cap: 'Gjenåpning av et tidligere gjengrodd steinbrudd på høyde med Hovsveien nr. 99. Bildet er tatt under kartlegging i 2026. Foto: Ruben E. Roos/NINA.'
@@ -454,7 +454,7 @@ Tidligere resultater viser at utplantede individer av smørbukk kan bli brukt so
 include_graphics("img/gjengroing_furuvarpveien_2026.jpg")
 ```
 
-Det er svært viktig at bevaringsutsetting av klippeblåvinge følges opp med systematisk overvåking over flere år. Selve utsettingen kan sees som et delmål, der hovedmålet er å etablere en selvopprettholdende bestand som overlever og reproduserer uten gjentatte utsettinger. Funn av individer kort tid etter utsetting er et godt tegn, men ikke tilstrekkelig til å dokumentere at tiltaket har lykkes. Overvåkingen må også undersøke om arten gjennomfører livssyklusen på lokaliteten, i hvilken grad individer sprer seg til omkringliggende arealer, og om nye generasjoner bidrar til å opprettholde bestanden over tid. Det kan være nyttig å engasjere frivillige i dette arbeidet, for eksempel leting etter og kartfesting av voksne individer i flyveperioden.
+Det er svært viktig at bevaringsutsetting av klippeblåvinge følges opp med systematisk overvåking over flere år. Selve utsettingen kan sees som et delmål, der hovedmålet er å etablere en selvopprettholdende bestand som overlever og reproduserer uten gjentatte utsettinger. Det er verdt å minne om at man i rødlistesammenheng krever at en populasjon er reproduserende i 10 år uten menneskelig hjelp (utsetting) foruten skjøtsel før den kan vurderes som etablert og tas med i rødlistevurderingen. Funn av individer kort tid etter utsetting er et godt tegn, men ikke tilstrekkelig til å dokumentere at tiltaket har lykkes. Overvåkingen må også undersøke om arten gjennomfører livssyklusen på lokaliteten, i hvilken grad individer sprer seg til omkringliggende arealer, og om nye generasjoner bidrar til å opprettholde bestanden over tid. Det kan være nyttig å engasjere frivillige i dette arbeidet, for eksempel leting etter og kartfesting av voksne individer i flyveperioden.
 
 Dersom en bestand ikke etablerer seg, kan det være vanskelig å identifisere årsakene. Uten genetiske undersøkelser er det blant annet vanskelig å vurdere hvilken betydning eventuell innavl og lav genetisk variasjon har sammenlignet med habitatforhold og andre miljøfaktorer. Kunnskapen om artens klimatiske krav er heller ikke fullstendig. Det er derfor vanskelig å fastslå hvorfor det finnes tilsynelatende egnede arealer hvor klippeblåvinge ikke forekommer. Ved å kombinere bestandsovervåking med registrering av habitatforhold, lokalklima og gjennomført skjøtsel kan vi få bedre grunnlag for å forstå hvorfor etableringen lykkes eller mislykkes. Denne kunnskapen er nødvendig for å justere tiltakene på den enkelte lokaliteten og forbedre valg av lokaliteter og metoder ved framtidige bevaringsutsettinger.
 
